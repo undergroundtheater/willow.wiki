@@ -3,12 +3,12 @@
   * Account creation
   * Email confirmation
 * Basic data management
-  * WLWMixin basics
-  * GenericTrait provided by willow.plugins.generic
-  * No trait management
-  * Plain character descriptions
+  * ~~WLWMixin basics~~
+  * ~~GenericTrait provided by willow.plugins.generic~~
+  * Simple trait management
+  * ~~Plain character descriptions~~
   * Stub Chargen
-* Bootstrap basic theme and templates
+* ~~Bootstrap basic theme and templates~~
 
 ## 0.2
 * User Profile management
