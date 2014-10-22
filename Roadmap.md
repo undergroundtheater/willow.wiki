@@ -2,12 +2,12 @@
 * Basic user management
   * Account creation
   * Email confirmation
-  * Stub Chargen
 * Basic data management
   * WLWMixin basics
   * GenericTrait provided by willow.plugins.generic
   * No trait management
   * Plain character descriptions
+  * Stub Chargen
 * Bootstrap basic theme and templates
 
 ## 0.2
