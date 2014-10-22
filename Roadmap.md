@@ -1,7 +1,7 @@
 ## 0.1
-* Basic user management
-  * Account creation
-  * Email confirmation
+* ~~Basic user management~~
+  * ~~Account creation~~
+  * ~~Email confirmation~~
 * Basic data management
   * ~~WLWMixin basics~~
   * ~~GenericTrait provided by willow.plugins.generic~~
