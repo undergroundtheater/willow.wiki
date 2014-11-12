@@ -4,6 +4,8 @@ This document assumes you have basic knowledge around development environments a
 
 For the environment, you will need python 2.7, pip and a database.  Database packages are out of scope, but the documentation for Flask and SQLAlchemy both provide substantial help in getting this set up.
 
+* Note from Drew: If you are working on windows, make sure you also install the Microsoft Visual C++ Compiler for Python, available at http://aka.ms/python27
+
 ## Frameworks
 
 Willow uses Flask and SQLAlchemy for its base framework.  This allows for simplified database interaction, but with complete flexibility with regards to the database design.  In addition, Flask allows for extending the functionality of the application without interfering with other functions.  
