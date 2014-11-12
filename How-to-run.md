@@ -58,8 +58,31 @@ Your structure should now be:
 
 ## Pip Install
 
+First, you'll want to be in your virtual environment - run the following from your working directory:
+
+`source willowenv\bin\activate`
+
+This will create environment variables in linux that point your current shell to use this copy of python.
+
 Once you have your virtual environment running, change into the source folder and run:
 
 `pip install -r requirements.txt`
 
 This may take a few minutes, and will fail for certain if you do not have a binary compiler on your system.  Windows users beware.
+
+# Running the Application
+
+Once you've got all the packages installed and are in the active virtual environment, it will run from within the willow folder with:
+
+`python run.py`
+
+## Details
+
+The details on how Flask and SQL-Alchemy work are beyond the scope of this, and can be found with a little bit of Google-fu.  Note that plugin tables are created upon first run, but you will still need to manually create the rest of the tables using the Flask shell provided with the application:
+
+`python manage.py shell`
+
+    >>> from willow.models import db
+    >>> db.create_all()
+
+That will do it!
