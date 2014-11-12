@@ -70,6 +70,8 @@ Once you have your virtual environment running, change into the source folder an
 
 `pip install -r requirements.txt`
 
+* Note from Drew: The current release of py-bcrypt (0.4) DOES NOT compile for windows.  In order to resolve the issue, I had to download the repository locally, and edit the pybc_blf.h file, adding stdlib.h to the other includes (as per comments at https://code.google.com/p/py-bcrypt/issues/detail?id=15)
+
 This may take a few minutes, and will fail for certain if you do not have a binary compiler on your system.  Windows users beware.
 
 # Running the Application
