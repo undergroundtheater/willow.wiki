@@ -1,0 +1,65 @@
+This document assumes you have basic knowledge around development environments and how the operating system can affect them.  This is written from the perspective of using Linux.
+
+# Environment
+
+For the environment, you will need python 2.7, pip and a database.  Database packages are out of scope, but the documentation for Flask and SQLAlchemy both provide substantial help in getting this set up.
+
+## Frameworks
+
+Willow uses Flask and SQLAlchemy for its base framework.  This allows for simplified database interaction, but with complete flexibility with regards to the database design.  In addition, Flask allows for extending the functionality of the application without interfering with other functions.  
+
+### Requirements
+
+In the requirements.txt, you will find the latest list of packages needed by Python to run the application.
+
+# Installation 
+
+##  Python
+
+Depending on your operating system, you will need Python, basic build tools (gcc or Visual Studio Express C/C++), and Python's setup_tools.  With setup tools:
+
+`easy_install pip`
+
+This will install the latest version of "pip".
+
+`pip install virtualenv`
+
+This will install "virtualenv", a python tool for creating virtual python environments.  Useful for installing packages for python, without making them clobber whatever your system uses - you can have separate containers so you don't mess up your OS.
+
+## Source code
+
+Installing git is out of scope for this, as is the general use of git.  You will need an account at www.github.com to submit code to our primary repository, but you are free to fork it and make whatever changes you want to your own version.  To retrieve the latest source code:
+
+`git clone git@github.com:undergroundtheater/willow.git -b develop`
+
+if that fails because of no SSH library, you can try this:
+
+`git clone https://github.com/undergroundtheater/willow.git -b develop`
+
+These commands will copy down the entire source tree and change history to a folder named "willow" in the same location you're in when you run the command - your "working directory".  It will also check out a specific branch, the develop branch, which is our main place to do dirty work. 
+
+## Create Virtual Environment
+
+virtualenv will create a full copy of your python installation and virtualize it so you can use it to test this application and separate specific packages it needs from your primary installation.
+
+Still in your working directory mentioned above, you will want to run:
+
+`virtualenv willowenv`
+
+This will create an additional folder in your working directory, called "willowenv".  Note that this will not work as easily for Windows users, but the Virtualenv documentation can help significantly more than this document.
+
+Your structure should now be:
+
+working_folder\
+    willow\
+       ...
+    willowenv\
+       ...
+
+## Pip Install
+
+Once you have your virtual environment running, change into the source folder and run:
+
+`pip install -r requirements.txt`
+
+This may take a few minutes, and will fail for certain if you do not have a binary compiler on your system.  Windows users beware.
