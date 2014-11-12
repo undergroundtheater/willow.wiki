@@ -50,11 +50,11 @@ This will create an additional folder in your working directory, called "willowe
 
 Your structure should now be:
 
-working_folder\
-    willow\
-       ...
-    willowenv\
-       ...
+    working_folder\
+        willow\
+           ...
+        willowenv\
+           ...
 
 ## Pip Install
 
