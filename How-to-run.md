@@ -6,6 +6,8 @@ For the environment, you will need python 2.7, pip and a database.  Database pac
 
 * Note from Drew: If you are working on windows, make sure you also install the Microsoft Visual C++ Compiler for Python, available at http://aka.ms/python27
 
+* Note from Drew: You will also need to install node.js (for npm), git, and then use npm to install bower, and THEN use bower install from within the willow directly (adjacent to the bower.json) to pull down the web components.
+
 ## Frameworks
 
 Willow uses Flask and SQLAlchemy for its base framework.  This allows for simplified database interaction, but with complete flexibility with regards to the database design.  In addition, Flask allows for extending the functionality of the application without interfering with other functions.  
