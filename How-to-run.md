@@ -42,6 +42,8 @@ if that fails because of no SSH library, you can try this:
 
 These commands will copy down the entire source tree and change history to a folder named "willow" in the same location you're in when you run the command - your "working directory".  It will also check out a specific branch, the develop branch, which is our main place to do dirty work. 
 
+* Note from Drew: If you want to work on the project, you want to fork it first instead of cloning the main repository.
+
 ## Create Virtual Environment
 
 virtualenv will create a full copy of your python installation and virtualize it so you can use it to test this application and separate specific packages it needs from your primary installation.
