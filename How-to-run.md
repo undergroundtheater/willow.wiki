@@ -2,11 +2,9 @@ This document assumes you have basic knowledge around development environments a
 
 # Environment
 
-For the environment, you will need python 2.7, pip and a database.  Database packages are out of scope, but the documentation for Flask and SQLAlchemy both provide substantial help in getting this set up.
+For the environment, you will need python 2.7, pip and a database.  Database packages are out of scope, but the documentation for Flask and SQLAlchemy both provide substantial help in getting this set up.  You will also need node.js, npm, git and bower.  You will use node.js to install npm, which can be used to install bower.  Once you have bower, see notes below.
 
-* Note from Drew: If you are working on windows, make sure you also install the Microsoft Visual C++ Compiler for Python, available at http://aka.ms/python27
-
-* Note from Drew: You will also need to install node.js (for npm), git, and then use npm to install bower, and THEN use bower install from within the willow directly (adjacent to the bower.json) to pull down the web components.
+Windows will need Microsoft Visual C++ Compiler for Python, available at http://aka.ms/python27 (Thanks to @wastevens).
 
 ## Frameworks
 
@@ -77,6 +75,12 @@ Once you have your virtual environment running, change into the source folder an
 * Note from Drew: The current release of py-bcrypt (0.4) DOES NOT compile for windows.  In order to resolve the issue, I had to download the repository locally, and edit the pybc_blf.h file, adding stdlib.h to the other includes (as per comments at https://code.google.com/p/py-bcrypt/issues/detail?id=15)
 
 This may take a few minutes, and will fail for certain if you do not have a binary compiler on your system.  Windows users beware.
+
+## Bower Components
+
+For bower / node components, you can take a look at the bowerrc / bower.json file for hints, or just:
+
+`bower install` from within the virtual environment and application root (see above).
 
 # Running the Application
 
