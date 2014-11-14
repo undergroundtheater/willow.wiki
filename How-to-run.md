@@ -30,7 +30,7 @@ This will install "virtualenv", a python tool for creating virtual python enviro
 
 ## Source code
 
-Installing git is out of scope for this, as is the general use of git.  You will need an account at www.github.com to submit code to our primary repository, but you are free to fork it and make whatever changes you want to your own version.  To retrieve the latest source code:
+Installing git is out of scope for this, as is the general use of git.  You will need an account at www.github.com to submit code to our primary repository, but you are free to fork it and make whatever changes you want to your own version.  To retrieve the latest source code for exploration:
 
 `git clone git@github.com:undergroundtheater/willow.git -b develop`
 
@@ -40,7 +40,7 @@ if that fails because of no SSH library, you can try this:
 
 These commands will copy down the entire source tree and change history to a folder named "willow" in the same location you're in when you run the command - your "working directory".  It will also check out a specific branch, the develop branch, which is our main place to do dirty work. 
 
-* Note from Drew: If you want to work on the project, you want to fork it first instead of cloning the main repository.
+If you want to contribute code, please fork the project on GitHub, and submit pull-requests as needed.  If you need help with this, please reach out to willow@undergroundtheater.org.
 
 ## Create Virtual Environment
 
@@ -84,7 +84,9 @@ For bower / node components, you can take a look at the bowerrc / bower.json fil
 
 # Running the Application
 
-Once you've got all the packages installed and are in the active virtual environment, it will run from within the willow folder with:
+Once you've got all the packages installed and are in the active virtual environment, you still need to create a settings.py in the willow/ sub-directory within the app. Find settings_dist.py and copy it to settings.py in the same location.  Edit and make sure the SECRET fields all have some random stuff in it, and you'll be okay.  Email needs flask-Mail configuration to work, so be advised you may have to manually fish out confirmation email codes to confirm your account.
+
+To start up the built-in server with flask:
 
 `python run.py`
 
