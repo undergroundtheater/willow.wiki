@@ -13,7 +13,7 @@
 ## 0.2
 * User Profile management
 * Configurable payment support (probably just PayPal to start)
-* Configurable Profile model using mixins
+* ~~Configurable Profile model using mixins~~
 * Chargen expansion
   * Simple views to create a character and set descriptions
 * Generic plugin expansion
