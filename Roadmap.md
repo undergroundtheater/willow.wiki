@@ -11,11 +11,11 @@
 * ~~Bootstrap basic theme and templates~~
 
 ## 0.2
-* User Profile management
+* ~~User Profile management~~
 * Configurable payment support (probably just PayPal to start)
 * ~~Configurable Profile model using mixins~~
-* Chargen expansion
-  * Simple views to create a character and set descriptions
+* ~~Chargen expansion~~
+  * ~~Simple views to create a character and set descriptions~~
 * Generic plugin expansion
   * Chargen hook to "purchase" traits at creation (chargen example)
   * Character calculation XP to "start" with experience traits (configurable)
